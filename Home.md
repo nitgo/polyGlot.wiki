@@ -1,10 +1,8 @@
-Welcome to the polyGlot wiki!
-
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
     <meta charset="UTF-8">
-    <title>Polyglot by nitgo</title>
+    <title>Polyglot</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" type="text/css" href="stylesheets/normalize.css" media="screen">
     <link href='http://fonts.googleapis.com/css?family=Open+Sans:400,700' rel='stylesheet' type='text/css'>
@@ -17,11 +15,7 @@ Welcome to the polyGlot wiki!
       <h2 class="project-tagline">A Chatting application that uses Google translation API to provide the functionality of translation for users interacting in different languages.</h2>
     </section>
 
-    <section class="main-content">
-      <h1>
-<a id="polyglot" class="anchor" href="#polyglot" aria-hidden="true"><span class="octicon octicon-link"></span></a>polyGlot</h1>
-
-<p>A chatting tool with the functionality of showing/ interpreting the conversation in the user specified language. This project will make use of befitting Google Translation API/ Bing translation API to perform translation in real time. </p>
+    <p>A chatting tool with the functionality of showing/ interpreting the conversation in the user specified language. This project will make use of befitting Google Translation API/ Bing translation API to perform translation in real time. </p>
 
 <h3>
 <a id="course-session" class="anchor" href="#course-session" aria-hidden="true"><span class="octicon octicon-link"></span></a>Course Session:</h3>
