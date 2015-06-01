@@ -5,7 +5,7 @@ A chatting tool with the functionality of showing/ interpreting the conversation
 This project will be completed as a part of the CSC579/ CSC466 requirement for the summer 2015 session. 
 Project Members: 
 * Nitin Goyal (CSC 466)
-*Harshit Jain (CSC 579)
+* Harshit Jain (CSC 579)
 
 ###What’s the problem and why is this important?
 There are many chatting tools available in the market with lots of functionality but there are few tools that we have encountered over our research that supports the functionality of translation. This tool can assist user communication in following ways:
