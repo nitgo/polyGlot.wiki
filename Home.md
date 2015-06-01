@@ -15,9 +15,6 @@ Welcome to the polyGlot wiki!
     <section class="page-header">
       <h1 class="project-name">Polyglot</h1>
       <h2 class="project-tagline">A Chatting application that uses Google translation API to provide the functionality of translation for users interacting in different languages.</h2>
-      <a href="https://github.com/nitgo/polyGlot" class="btn">View on GitHub</a>
-      <a href="https://github.com/nitgo/polyGlot/zipball/master" class="btn">Download .zip</a>
-      <a href="https://github.com/nitgo/polyGlot/tarball/master" class="btn">Download .tar.gz</a>
     </section>
 
     <section class="main-content">
