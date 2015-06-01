@@ -7,8 +7,6 @@ Project Members:
 * Nitin Goyal (CSC 466)
 *Harshit Jain (CSC 579)
 
-###Website:[polyGlot](http://nitgo.github.io/polyGlot/)
-
 ###What’s the problem and why is this important?
 There are many chatting tools available in the market with lots of functionality but there are few tools that we have encountered over our research that supports the functionality of translation. This tool can assist user communication in following ways:
 * It assist the users of different language origin to interact with each other without being bounded by the language constraints.
