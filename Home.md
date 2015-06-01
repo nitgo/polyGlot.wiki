@@ -4,8 +4,8 @@ A chatting tool with the functionality of showing/ interpreting the conversation
 ###Course Session:
 This project will be completed as a part of the CSC579/ CSC466 requirement for the summer 2015 session. 
 Project Members: 
-* Harshit Jain (CSC 579) 
 * Nitin Goyal (CSC 466)
+*Harshit Jain (CSC 579)
 
 ###Website:[polyGlot](http://nitgo.github.io/polyGlot/)
 
