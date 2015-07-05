@@ -18,15 +18,15 @@ There are few tools like skype and mobile apps like DROTR - calls and Chat trans
 ###What’s our Approach?
 We are looking for a minimal chatting solution with the translation functionality. Development of this tool will be done in Java using the networking module to interact with a web Space supported by a database. We assume that this application will be lightweight and much more flexible in terms of resource consumption. We have some experience in load/ stress testing web applications using JMeter, so we will be doing some stress testing on this tool to complete the quantitative.
 Expected Deliverables:  
-* Week 1-2: Creation of a two interacting module/ GUI that will support interaction on localhost.
-* Week 2-3: Extending the modules to support interaction on two independent machine using the setup server/ web space.
-* Week 3-4: Incorporating translation functionality on the modules.
-* Week 4-5: Improving the GUI to make use of translation API and bug fixes.
-* Week 5-6: Support for multiple peers interaction and database management.
-* Week 6-7: Basic Functional, user and Stress testing on the tool.
+* Week 1-2: Initial proof of concept for the chatting tool with preliminary research of technologies and frameworks.
+* Week 2-3: Initial module development and research on Google API.Decision making on user interface design.
+* Week 3-4: Coding the interface design and the logic behind it. Re-factoring the code.
+* Week 4-5: Adding end to end chatting functionality using a web space.Database schema design.Code Clean-up.
+* Week 5-6: Incorporate translation functionality using Google API.Testing the accuracy, speed, usability of the application.
+* Week 6-7: Finishing up the testing with quantitative and qualitative discussion.
 
 ###Resources required:  
-* Translation API (Paid/Free)
+* Google Translation API
 * Web Space to host the server and database
 
 
